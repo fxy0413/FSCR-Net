@@ -14,11 +14,11 @@
   Xingyou Fang, Zhiyu Li, Zhirun Zheng, Xuanning Huang, Dekun Lin, Mingjian Fu, Qi Li, Wenxi Liu
 </p>
 
-<!-- Replace the arXiv href with the paper URL and change Coming%20soon to Paper once available. -->
+<!-- Replace the TGRS and arXiv badge links with the paper URLs when available. -->
 <p align="center">
-  <a href="https://www.grss-ieee.org/publications/transactions-on-geoscience-remote-sensing/"><img src="https://img.shields.io/badge/IEEE%20TGRS-Accepted-00629B?style=flat-square&amp;labelColor=202B3C" alt="IEEE TGRS — Accepted"></a>
-  <a href="https://arxiv.org/"><img src="https://img.shields.io/badge/arXiv-Coming%20soon-B31B1B?style=flat-square&amp;labelColor=202B3C&amp;logo=arxiv&amp;logoColor=white" alt="arXiv — Coming soon"></a>
-  <a href="#installation"><img src="https://img.shields.io/badge/PyTorch-2.9.1-D25334?style=flat-square&amp;labelColor=202B3C&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch 2.9.1"></a>
+  <a href="https://www.ieee.org/"><img src="https://img.shields.io/badge/TGRS-paper-00629B?style=flat-square&amp;labelColor=202B3C" alt="TGRS paper"></a>
+  <a href="https://arxiv.org/"><img src="https://img.shields.io/badge/arXiv-paper-B31B1B?style=flat-square&amp;labelColor=202B3C&amp;logo=arxiv&amp;logoColor=white" alt="arXiv paper"></a>
+  <img src="https://img.shields.io/badge/PyTorch-2.9.1-D25334?style=flat-square&amp;labelColor=202B3C&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch 2.9.1">
 </p>
 
 <p align="center">
@@ -53,8 +53,8 @@
 The experiments used Linux, a single NVIDIA L20 GPU (48 GB), PyTorch 2.9.1, and CUDA 12.8.
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate
+python -m venv FSCR
+source FSCR/bin/activate
 python -m pip install torch==2.9.1 torchvision==0.24.1 --index-url https://download.pytorch.org/whl/cu128
 python -m pip install -r requirements.txt
 ```
