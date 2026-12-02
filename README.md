@@ -49,7 +49,7 @@
 
 ### Installation
 
-The experiments used Linux, a single NVIDIA L20 GPU (48 GB), PyTorch 2.9.1, and CUDA 12.8. Run the following from the repository root.
+The experiments used Linux, a single NVIDIA L20 GPU (48 GB), PyTorch 2.9.1, and CUDA 12.8.
 
 ```bash
 python -m venv .venv
@@ -57,8 +57,6 @@ source .venv/bin/activate
 python -m pip install torch==2.9.1 torchvision==0.24.1 --index-url https://download.pytorch.org/whl/cu128
 python -m pip install -r requirements.txt
 ```
-
-TorchVision downloads the ImageNet initialization for ResNet-18 when needed. [PyTorch builds for other platforms](https://pytorch.org/get-started/previous-versions/)
 
 ### Data Preparation
 
@@ -77,7 +75,7 @@ datasets/
     └── test/   # A/, B/, label/
 ```
 
-Create the same split structure inside each dataset directory you use. Replace `SECOND` in the commands below with the name of your dataset.
+Create the same split structure inside each dataset directory you use.
 
 ### Training
 
@@ -85,7 +83,7 @@ Create the same split structure inside each dataset directory you use. Replace `
 python train.py --dataset SECOND --data-root datasets
 ```
 
-Training starts from an ImageNet-pretrained ResNet-18 and uses random horizontal and vertical flips and color jitter. The default random seed is 2025. Adam runs for 200 epochs with batch size 4, a learning rate of `1e-4`, and weight decay of `5e-4`. Cosine annealing lowers the learning rate to `1e-6`. The structure support weight is γ = 1.5, and the loss uses α = 5 and λ = 0.10.
+Training starts from an ImageNet-pretrained ResNet-18 and uses random horizontal and vertical flips and color jitter. The default random seed is 2025. Adam runs for 200 epochs. The structure support weight is γ = 1.5, and the loss uses α = 5 and λ = 0.10.
 
 The trainer saves the checkpoint with the highest validation IoU to `checkpoints/SECOND/best.pt`.
 
@@ -96,15 +94,15 @@ python evaluate.py --dataset SECOND --data-root datasets \
   --checkpoint checkpoints/SECOND/best.pt --save-masks
 ```
 
-The evaluator reports IoU, F1, precision, recall, and overall accuracy in `outputs/SECOND/test/metrics.json`. It binarizes the change probability map at 0.5. With `--save-masks`, it also exports binary PNG masks.
+The evaluator reports IoU, F1, precision, recall, and overall accuracy in `outputs/SECOND/test/metrics.json`.
 
 ## Citation
 
 ```bibtex
-@article{fang_fscrnet,
+@article{fang2026fscrnet,
   author  = {Fang, Xingyou and Li, Zhiyu and Zheng, Zhirun and Huang, Xuanning
              and Lin, Dekun and Fu, Mingjian and Li, Qi and Liu, Wenxi},
-  title   = {Frequency-Spatial Decoupling and Bi-Temporal Consistency Refinement
+  title   = {Frequency-Spatial Decoupling and BiTemporal Consistency Refinement
              for Remote Sensing Change Detection},
   journal = {IEEE Transactions on Geoscience and Remote Sensing},
   note    = {Accepted for publication on November 27, 2026}
