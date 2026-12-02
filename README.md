@@ -1,7 +1,7 @@
 <div>
-  <img src="./figures/fuzhou-university.svg" align="right" width="48" height="48" alt="Fuzhou University">
+  <img src="./figures/fuzhou-university.svg" align="right" width="56" height="56" alt="Fuzhou University">
   <a href="https://www.grss-ieee.org/publications/transactions-on-geoscience-remote-sensing/">
-    <img src="./figures/ieee-tgrs.png" width="225" height="46" alt="IEEE Transactions on Geoscience and Remote Sensing">
+    <img src="./figures/ieee-tgrs.png" width="260" height="53" alt="IEEE Transactions on Geoscience and Remote Sensing">
   </a>
 </div>
 
@@ -74,8 +74,6 @@ datasets/
     ├── val/    # A/, B/, label/
     └── test/   # A/, B/, label/
 ```
-
-Create the same split structure inside each dataset directory you use.
 
 ### Training
 
