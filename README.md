@@ -1,11 +1,16 @@
-<h1 align="center">FSCR-Net</h1>
+<div>
+  <img src="./figures/fuzhou-university.svg" align="right" width="48" height="48" alt="Fuzhou University">
+  <a href="https://www.grss-ieee.org/publications/transactions-on-geoscience-remote-sensing/">
+    <img src="./figures/ieee-tgrs.png" width="225" height="46" alt="IEEE Transactions on Geoscience and Remote Sensing">
+  </a>
+</div>
 
-<h3 align="center">Frequency-Spatial Decoupling and Bi-Temporal Consistency Refinement for Remote Sensing Change Detection</h3>
+---
+
+<h3 align="center">Frequency-Spatial Decoupling and BiTemporal Consistency Refinement<br>for Remote Sensing Change Detection</h3>
 
 <p align="center">
-  Xingyou Fang · Zhiyu Li · Zhirun Zheng · Xuanning Huang<br>
-  Dekun Lin · Mingjian Fu · Qi Li · Wenxi Liu<br>
-  <em>Fuzhou University</em>
+  Xingyou Fang, Zhiyu Li, Zhirun Zheng, Xuanning Huang, Dekun Lin, Mingjian Fu, Qi Li, Wenxi Liu
 </p>
 
 <!-- Replace the arXiv href with the paper URL and change Coming%20soon to Paper once available. -->
@@ -17,7 +22,7 @@
 
 <p align="center">
   <a href="#overview"><strong>Overview</strong></a> ·
-  <a href="#get-started"><strong>Get Started</strong></a> ·
+  <a href="#training"><strong>Training</strong></a> ·
   <a href="#evaluation"><strong>Evaluation</strong></a> ·
   <a href="#citation"><strong>Citation</strong></a>
 </p>
@@ -26,7 +31,7 @@
 
 ## Updates
 
-**Nov. 27, 2026** · Accepted by **IEEE TGRS**.
+🎉 **Nov. 27, 2026** · Accepted by **IEEE Transactions on Geoscience and Remote Sensing**.
 
 ## Overview
 
@@ -61,13 +66,18 @@ Prepare aligned 512 × 512 RGB pairs and single-channel binary masks. Match each
 
 ```text
 datasets/
+├── BCDD/
+├── CLCD/
+├── DSIFN/
+├── GoogleBuilding/
+├── LEV/
 └── SECOND/
     ├── train/  # A/, B/, label/
     ├── val/    # A/, B/, label/
     └── test/   # A/, B/, label/
 ```
 
-Set `--data-root` to the directory containing the dataset folders.
+Create the same split structure inside each dataset directory you use. Replace `SECOND` in the commands below with the name of your dataset.
 
 ### Training
 
@@ -87,22 +97,6 @@ python evaluate.py --dataset SECOND --data-root datasets \
 ```
 
 The evaluator reports IoU, F1, precision, recall, and overall accuracy in `outputs/SECOND/test/metrics.json`. It binarizes the change probability map at 0.5. With `--save-masks`, it also exports binary PNG masks.
-
-<details>
-<summary><strong>Reliability comparison</strong></summary>
-
-Train a second model with α = 0 and pass its checkpoint to the same evaluator. The report in `outputs/SECOND/test/reliability.json` compares the full model, decoder gate-off, and the α = 0 model.
-
-```bash
-python train.py --dataset SECOND --data-root datasets \
-  --alpha 0 --output-dir checkpoints/alpha0
-
-python evaluate.py --dataset SECOND --data-root datasets \
-  --checkpoint checkpoints/SECOND/best.pt \
-  --alpha-zero-checkpoint checkpoints/alpha0/SECOND/best.pt
-```
-
-</details>
 
 ## Citation
 
