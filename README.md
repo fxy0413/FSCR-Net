@@ -4,8 +4,9 @@
     <img src="./figures/ieee-tgrs.png" width="260" height="53" alt="IEEE Transactions on Geoscience and Remote Sensing">
   </a>
 </div>
-
----
+<div>
+  <img src="./figures/header-divider.svg" width="100%" height="16" alt="">
+</div>
 
 <h3 align="center">Frequency-Spatial Decoupling and BiTemporal Consistency Refinement<br>for Remote Sensing Change Detection</h3>
 
