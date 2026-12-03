@@ -15,7 +15,10 @@
 </p>
 
 <p align="center">
-  <a href="https://ieeexplore.ieee.org/document/11820874"><img src="https://img.shields.io/badge/TGRS-paper-00629B?style=flat-square&amp;labelColor=202B3C" alt="TGRS paper" align="middle"></a> ·
+  <a href="https://ieeexplore.ieee.org/document/11820874"><img src="https://img.shields.io/badge/TGRS-paper-00629B?style=flat-square&amp;labelColor=202B3C" alt="TGRS paper"></a>
+</p>
+
+<p align="center">
   <a href="#overview"><strong>Overview</strong></a> ·
   <a href="#training"><strong>Training</strong></a> ·
   <a href="#evaluation"><strong>Evaluation</strong></a> ·
