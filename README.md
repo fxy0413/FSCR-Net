@@ -14,14 +14,8 @@
   Xingyou Fang, Zhiyu Li, Zhirun Zheng, Xuanning Huang, Dekun Lin, Mingjian Fu, Qi Li, Wenxi Liu
 </p>
 
-<!-- Replace the TGRS and arXiv badge links with the paper URLs when available. -->
 <p align="center">
-  <a href="https://www.ieee.org/"><img src="https://img.shields.io/badge/TGRS-paper-00629B?style=flat-square&amp;labelColor=202B3C" alt="TGRS paper"></a>
-  <a href="https://arxiv.org/"><img src="https://img.shields.io/badge/arXiv-paper-B31B1B?style=flat-square&amp;labelColor=202B3C&amp;logo=arxiv&amp;logoColor=white" alt="arXiv paper"></a>
-  <img src="https://img.shields.io/badge/PyTorch-2.9.1-D25334?style=flat-square&amp;labelColor=202B3C&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch 2.9.1">
-</p>
-
-<p align="center">
+  <a href="https://ieeexplore.ieee.org/document/11820874"><img src="https://img.shields.io/badge/TGRS-paper-00629B?style=flat-square&amp;labelColor=202B3C" alt="TGRS paper" align="middle"></a> ·
   <a href="#overview"><strong>Overview</strong></a> ·
   <a href="#training"><strong>Training</strong></a> ·
   <a href="#evaluation"><strong>Evaluation</strong></a> ·
@@ -98,12 +92,14 @@ The evaluator reports IoU, F1, precision, recall, and overall accuracy in `outpu
 ## Citation
 
 ```bibtex
-@article{fang2026fscrnet,
-  author  = {Fang, Xingyou and Li, Zhiyu and Zheng, Zhirun and Huang, Xuanning
-             and Lin, Dekun and Fu, Mingjian and Li, Qi and Liu, Wenxi},
-  title   = {Frequency-Spatial Decoupling and BiTemporal Consistency Refinement
-             for Remote Sensing Change Detection},
-  journal = {IEEE Transactions on Geoscience and Remote Sensing},
-  note    = {Accepted for publication on November 27, 2026}
-}
+@ARTICLE{11820874,
+  author={Fang, Xingyou and Li, Zhiyu and Zheng, Zhirun and Huang, Xuanning and Lin, Dekun and Fu, Mingjian and Li, Qi and Liu, Wenxi},
+  journal={IEEE Transactions on Geoscience and Remote Sensing},
+  title={Frequency-Spatial Decoupling and Bi-Temporal Consistency Refinement for Remote Sensing Change Detection},
+  year={2026},
+  volume={},
+  number={},
+  pages={1-1},
+  keywords={Remote sensing change detection;frequency-spatial decoupling;bi-temporal consistency},
+  doi={10.1109/TGRS.2026.3759041}}
 ```
